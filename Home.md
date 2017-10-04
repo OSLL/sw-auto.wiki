@@ -1,1 +1,3 @@
-Welcome to the Master-s-thesis wiki!
+## [Algorithms](https://github.com/EduardBlees/Master-s-thesis/wiki/Algorithms)
+
+***
