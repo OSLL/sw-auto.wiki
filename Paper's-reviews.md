@@ -1,14 +1,13 @@
-## 1. Проверка творчества: 10 сервисов для оценки качества текстов
+## 1. SEO-анализ текста
 
-> **[Source1](https://vc.ru/7858-content-services)**
-**[Source2](https://shard-copywriting.ru/guest/giga-post-seo-analiz-teksta-11-instrumentov-dlya-kopiraytera#tosh)**
+> **[Проверка творчества: 10 сервисов для оценки качества текстов](https://vc.ru/7858-content-services)**
 
-> **Review**
+> **[SEO-анализ текста: 11 инструментов для копирайтера](https://shard-copywriting.ru/guest/giga-post-seo-analiz-teksta-11-instrumentov-dlya-kopiraytera#tosh)**
     
-    Полезное из ресурса:
-    1. Закон Ципфа
-    2. Стоп-слова, определение водности
-    3. [Отличная таблица по автоматизации проверки текста](https://shard-copywriting.ru/guest/giga-post-seo-analiz-teksta-11-instrumentov-dlya-kopiraytera#tosh)
+### **Полезное из ресурсов**
+1. Закон Ципфа
+2. Стоп-слова, определение водности
+3. [Отличная таблица](https://shard-copywriting.ru/guest/giga-post-seo-analiz-teksta-11-instrumentov-dlya-kopiraytera#tosh)
 
 
 
