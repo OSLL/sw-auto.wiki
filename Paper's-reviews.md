@@ -9,6 +9,14 @@
 2. Стоп-слова, определение водности
 3. [Отличная таблица](https://shard-copywriting.ru/guest/giga-post-seo-analiz-teksta-11-instrumentov-dlya-kopiraytera#tosh)
 
+## 2. Стиль научной статьи
+
+> **[Стиль научной статьи](https://moluch.ru/information/stil-nauchnoj-stati/)**
+    
+### **Полезное из ресурсов**
+to do
+
+
 
 
 
