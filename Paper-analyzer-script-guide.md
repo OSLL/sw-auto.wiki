@@ -1,3 +1,3 @@
 ## How to run
 
-Run `zipf.py _path-to-folder-with-pdf_`
+Run `zipf.py path-to-folder-with-pdf`
