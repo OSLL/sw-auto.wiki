@@ -2,12 +2,12 @@
 
 ### Check .pdf file
 
-`./zipf.py <path-to-file>`
+`python3 zipf.py <path-to-file>`
 
 ### Check all .pdf files in folder
 
-`./zipf.py --dir <path-to-directory-with-files>`
+`python3 --dir <path-to-directory-with-files>`
 
 ### Help
 
-`./zipf.py -h`
+`python3 -h`
